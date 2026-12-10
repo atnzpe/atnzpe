@@ -1,6 +1,6 @@
 # Olá, eu sou o Gleyson Atanazio 👋🏿
 
-**Desenvolvedor Full Stack Júnior** em Igarassu–PE, no 5º período de Engenharia da Computação. Construo sistemas de gestão (SaaS) para artes marciais, educação e pequenos negócios, do banco de dados com regras de segurança até a tela que o aluno usa no celular.
+**Desenvolvedor Full Stack Júnior** em Igarassu–PE, cursando Engenharia de Software. Construo sistemas de gestão (SaaS) para artes marciais, educação e pequenos negócios, do banco de dados com regras de segurança até a tela que o aluno usa no celular.
 
 > Fazer as coisas acontecerem da forma mais simples e objetiva.
 
