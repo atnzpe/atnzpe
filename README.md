@@ -4,6 +4,8 @@
 
 > Fazer as coisas acontecerem da forma mais simples e objetiva.
 
+🚀 Estou começando a **[3DroneAssú](https://github.com/3droneassu)**: tecnologia para pequenas empresas, em construção e com transparência.
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gleysonatanazio/)
 [![Portfólio](https://img.shields.io/badge/Portfólio-C2410C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atnzpe.github.io/)
 [![E-mail](https://img.shields.io/badge/E--mail-000?style=for-the-badge&logo=gmail&logoColor=E94D5F)](mailto:gleysonasilva@gmail.com)
