@@ -1,188 +1,137 @@
-# Olá, eu sou o Gleyson Atanazio 👋🏿
+<!-- Este arquivo é a página de apresentação que aparece em github.com/atnzpe. -->
 
-**Desenvolvedor Full Stack Júnior**, cursando Engenharia de Software. Construo sistemas de gestão (SaaS) para artes marciais, educação e pequenos negócios, do banco de dados com regras de segurança até a tela que o aluno usa no celular.
+<div align="center">
 
-> Fazer as coisas acontecerem da forma mais simples e objetiva.
+# Gleyson Atanazio
 
-🚀 Estou começando a **[3DroneAssú](https://github.com/3droneassu)**: tecnologia para pequenas empresas, em construção e com transparência.
+**Mais de 14 anos implantando e dando suporte a sistemas ERP e automação comercial, agora também no desenvolvimento.**
+
+Curso Engenharia de Software (Descomplica, conclusão em 2028).<br>
+Busco vaga CLT ou estágio em **suporte, implantação ou desenvolvimento júnior**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gleysonatanazio/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gleysonasilva@gmail.com)
 [![Portfólio](https://img.shields.io/badge/Portfólio-C2410C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://atnzpe.github.io/)
-[![E-mail](https://img.shields.io/badge/E--mail-000?style=for-the-badge&logo=gmail&logoColor=E94D5F)](mailto:gleysonasilva@gmail.com)
 
----
+</div>
 
-## 🚧 No que estou trabalhando
+## Projetos reais
 
-### Produtos próprios
+<!-- Tabela de 2 colunas: cada <td> é o cartão de um projeto.
+     Para trocar um print, substitua a imagem em assets/ mantendo o mesmo nome (tamanho ideal: 1280 x 720). -->
+<table>
+  <tr>
+    <!-- Cartão 1: placar eletrônico (código aberto) -->
+    <td width="50%" valign="top">
+      <!-- Sem print por enquanto: o app precisa ser ajustado para abrir na versão atual do Flet. -->
+      <h3>Placar eletrônico da CBSA</h3>
+      <p>Controla tempo e pontuação das lutas de Sambo e se adapta do celular ao telão.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/Flet-0175C2?style=flat-square&logo=flutter&logoColor=white" alt="Flet">
+      </p>
+      <p><a href="https://github.com/atnzpe/placar-eletronico">Ver o código</a></p>
+    </td>
+    <!-- Cartão 2: painel da CBSA (código privado, por isso o link é o do site) -->
+    <td width="50%" valign="top">
+      <img src="./assets/painel-cbsa.png" alt="Tela de entrada do painel administrativo da CBSA, com usuário e senha" width="100%">
+      <h3>Painel Administrativo da CBSA</h3>
+      <p>Área interna onde a Confederação Brasileira de Sambo administra o conteúdo do seu portal.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+      </p>
+      <p><a href="https://www.sambocbsa.com.br/">Ver o portal</a> · código privado</p>
+    </td>
+  </tr>
+  <tr>
+    <!-- Cartão 3: DojoManager (quando o repositório for aberto, trocar o texto e pôr o link do código) -->
+    <td width="50%" valign="top">
+      <img src="./assets/dojomanager.png" alt="Tela de entrada do DojoManager, com e-mail e senha" width="100%">
+      <h3>DojoManager</h3>
+      <p>Gestão de academias e federações de artes marciais: alunos, chamada, financeiro e campeonatos. Em desenvolvimento, com abertura do código em preparação.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+      </p>
+      <p><a href="https://dojomanager-saas.vercel.app/">Ver o sistema</a></p>
+    </td>
+    <!-- Cartão 4: Takimura (a ligação com o DojoManager ainda não existe: cada um usa o seu banco) -->
+    <td width="50%" valign="top">
+      <img src="./assets/takimura-fight.png" alt="Site da Takimura Fight, na parte das modalidades de karatê" width="100%">
+      <h3>Takimura Fight</h3>
+      <p>Landing page da equipe, com eventos e cadastro de filiados em 4 etapas. Próxima fase: integração com o DojoManager.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+      </p>
+      <p><a href="https://takimurafight.vercel.app/">Ver o site</a></p>
+    </td>
+  </tr>
+</table>
 
-| Projeto | O que é | Stack | Status |
-|---|---|---|---|
-| 🥋 **Dojo Manager** | SaaS para academias, federações e confederações de artes marciais: alunos, chamada por PIN, financeiro, cursos, campeonatos, placar e telão. Cada instituição só enxerga os próprios dados. | React 19 · TypeScript · Supabase (PostgreSQL + RLS) · Vercel | Em desenvolvimento · em teste com pessoas antes do primeiro piloto |
-| 💇🏿 **SoFi OS** | Plataforma para vários pequenos negócios, cada um isolado no banco: agendamento de serviços, estoque com catálogo público e, em seguida, pedidos de delivery. | React · TypeScript · Supabase | Em desenvolvimento · loja de celulares em teste |
-| 🦎 **Lagartixa de Fogo** | App de oficina para carro, moto e veículos elétricos, no celular e sem internet: ordem de serviço, orçamento, estoque, agenda com lembrete de manutenção e diagnóstico de elétricos. Plano grátis com 12 OS por mês. | Python · Flet · SQLite · MVVM | Em construção · cadastros prontos; OS e app Android em seguida |
+### Outros projetos
 
-<details>
-<summary><b>🥋 Dojo Manager: o que o sistema já faz</b></summary>
+<!-- Situação de 30/12/2026. Projeto privado aparece sem link de código. -->
+- **[Ragnar Ukraine Course](https://ragnarukrainecourse.com.br/):** plataforma de cursos no ar (versão 0.86), com Pix, videoaulas e painel do instrutor. Laravel, React e MySQL.
+- **Lagartixa de Fogo:** app de oficina que funciona sem internet, em construção. Cadastros e estoque prontos; ordem de serviço é a próxima fase. Python e Flet.
+- **SoFi OS:** agendamento, estoque e vendas para pequenos negócios, em teste com uma loja. React e Supabase.
+- **[IBTO](https://ib-to.org):** site no ar e plataforma de cursos em ambiente de teste, em pausa. React e Laravel.
+- **[COBRAM](https://cobram.org/) e [MAIC](https://internationalconfederation.org/):** qualidade (QA), SEO e acessibilidade dos sites, como voluntário.
 
-- **Hierarquia real:** Confederação → Federação → Academia → Aluno, com isolamento de dados feito no próprio banco (PostgreSQL Row Level Security)
-- **Alunos:** cadastro com aprovação, ficha completa, troca de senha obrigatória no primeiro acesso e cargos (aluno, instrutor, gestor, admin)
-- **Tatame virtual:** chamada por PIN em tempo real, turmas do dia e locais de treino com rota e WhatsApp
-- **Financeiro:** painel de inadimplência e régua de cobrança com atalho para WhatsApp
-- **Cursos e eventos:** vitrine pública, inscrição com controle de vagas e lista de inscritos em CSV
-- **Campeonatos:** criação de eventos e categorias, inscrição com trava de adimplência, motor de regras de placar (Sambo, Jiu-Jitsu, Karatê, Pencak Silat) e visibilidade pública, interna ou por convite
-- **Tatame Digital:** placar ao vivo com telão público, apito, julgamento por vários árbitros e súmula gravada no banco
-- **Também:** exames de faixa, ranking, certificados, videoteca e programa técnico
-- **Qualidade:** React Hook Form + Zod, testes com Vitest, checagem de tipos e CI no GitHub Actions
+## Stack
 
-</details>
-
-<details>
-<summary><b>💇🏿 SoFi OS: o que o sistema já faz</b></summary>
-
-- **Multi-estabelecimento:** cada negócio com seus próprios dados, configuração white-label (marca, horários, PIX, redes sociais)
-- **Serviços e equipe:** cadastro de serviços com ficha técnica (custo de insumos) e profissionais com habilidades e dias de trabalho
-- **Estoque:** insumos com código de barras
-- **Loja do cliente:** vitrine de serviços e produtos
-- **Painel KDS:** acompanhamento dos pedidos e atendimentos em quadro (kanban)
-- **Em andamento:** ambiente de teste de uma loja de celulares; depois, pedidos de delivery com tela da equipe e aviso ao cliente pelo WhatsApp
-
-</details>
-
-### Projetos com instituições
-
-| Instituição | O que faço | Stack | Site |
-|---|---|---|---|
-| **CBSA** · Confederação Brasileira de Sambo | Portal e novo painel administrativo em Laravel, ambos em produção (SEO, acessibilidade, mobile first, vários idiomas, LGPD) | PHP 8 · Laravel 13 · MySQL · GitHub Actions | [sambocbsa.com.br](https://www.sambocbsa.com.br/) |
-| **IBTO** · Instituto Brasileiro de Treinamento Operacional | Site institucional no ar e plataforma de cursos em homologação para o piloto (matrículas, provas, certificados com validação pública e área do filiado) | React · TypeScript · Laravel 13 · MySQL | [ib-to.org](https://ib-to.org) |
-| **Ragnar Ukraine Course** · instrutor de drones táticos | Plataforma de cursos no ar (versão 0.78): vitrine, Pix confirmado pelo PagBank que libera o curso, videoaulas, painel do instrutor, botão de Libras | Laravel 13 · React · TypeScript · MySQL | [ragnarukrainecourse.com.br](https://ragnarukrainecourse.com.br/) |
-| **Takimura Fight** | Landing page integrada ao Dojo Manager | React · TypeScript · Vite | [takimurafight.vercel.app](https://takimurafight.vercel.app/) |
-| **COBRAM** · Confederação Brasileira de Artes Marciais | Desenvolvedor Web: apoio técnico, presença digital e QA do site | — | [cobram.org](https://cobram.org/) |
-
-### Código aberto
-
-| Repositório | Descrição | Stack |
-|---|---|---|
-| [placar-eletronico](https://github.com/atnzpe/placar-eletronico) | Placar eletrônico adaptativo para Sambo e outras artes marciais | Python |
-| [krav_maga_analyzer](https://github.com/atnzpe/krav_maga_analyzer) | Compara o vídeo do aluno com o do mestre e dá uma pontuação ao movimento | Python |
-| [quiz_sfpc](https://github.com/atnzpe/quiz_sfpc) | Simulado para a certificação Scrum Foundation (SFPC) | Python · Flet |
-| [app-receitas](https://github.com/atnzpe/app-receitas) | App de receitas offline-first em arquitetura MVVM | Python · Flet · SQLite |
-| [DojoManager-Comercial](https://github.com/atnzpe/DojoManager-Comercial) | Primeira versão do Dojo Manager, sem custo de servidor | Google Apps Script |
-
----
-
-<!-- Mapa de todos os repositórios (situação de 24/12/2026). Regra: repositório privado aparece
-     sem link e sem o nome do cliente (LGPD e combinado com cada cliente). -->
-## 🗺️ Mapa de todos os repositórios
-
-Para que cada projeto serve, onde estamos e para onde vamos. Os privados aparecem **sem o nome do cliente**, de acordo com a LGPD e com o combinado com cada cliente. *Situação de 24/12/2026.*
-
-<details>
-<summary><b>Produtos próprios</b> · plataformas que eu crio e mantenho</summary>
-
-| Projeto | Serve para | Onde estamos | Próximo passo |
-|---|---|---|---|
-| 🥋 Dojo Manager 🔒 | Gestão de academias, federações e confederações de artes marciais | 35 entregas construídas, juntas numa versão de integração para o teste com pessoas | Homologação, contas de teste, abertura do código e primeiro piloto com uma equipe de lutas |
-| 💇🏿 SoFi OS 🔒 | Uma plataforma para vários pequenos negócios, cada um com os seus dados isolados | Ambiente de teste de uma loja no ar, esperando o teste com o cliente | Primeiro piloto e, depois, abrir o código |
-| 🦎 Lagartixa de Fogo 🔒 | App de oficina para carro, moto e elétricos: OS, orçamento, estoque, agenda e diagnóstico, sem internet | Repositório único criado em 24/12/2026 juntando cinco projetos; cadastros e estoque funcionando, 205 fichas de diagnóstico prontas | OS com PDF e WhatsApp, plano pago por código, app Android e piloto com uma rede de lojas de bicicleta |
-| 📦 Contador de estoque 🔒 | App de celular para contar estoque pelo código de barras e exportar no formato do sistema da loja | Só o plano escrito | Construir depois do piloto da loja |
-
-</details>
-
-<details>
-<summary><b>Clientes e instituições</b> · trabalho para organizações reais</summary>
-
-| Projeto | Serve para | Onde estamos | Próximo passo |
-|---|---|---|---|
-| [IBTO · site](https://github.com/atnzpe/Instituto-Brasileiro-de-Treinamento-Operacional) | Site do instituto, com blog, eventos e Rede Nacional de instrutores | No ar, 53 tarefas concluídas | Seguir depois da reunião com a diretoria |
-| [IBTO · plataforma de cursos](https://github.com/atnzpe/ibto-plataforma) | Matrícula, provas, certificados com validação pública e área do filiado | Em homologação para o piloto | Piloto e publicação |
-| CBSA · portal e painel 🔒 | Portal da Confederação Brasileira de Sambo e novo painel em Laravel | Portal e painel novo em produção | Acompanhar o uso do painel e ajustar o que a confederação pedir |
-| Ragnar Ukraine Course 🔒 | Cursos de um instrutor de drones táticos, a partir da maquete do cliente | No ar, versão 0.78 (21/12/2026) | Seguir os pedidos do instrutor, versão por versão |
-| Landing page de uma equipe de lutas 🔒 | Página de apresentação ligada ao Dojo Manager | No ar | Receber os dados do Dojo Manager no piloto |
-| Clientes do SoFi OS (5 repositórios sem código) 🔒 | Guardam só o combinado com cada cliente: uma loja de celulares, um restaurante, um comércio com entregas, uma rede de lojas de bicicleta e um salão de tranças | Loja com teste no ar; os outros em levantamento | Teste com a loja; depois, o restaurante e a primeira loja de bicicleta |
-
-</details>
-
-<details>
-<summary><b>Versões anteriores e protótipos</b> · onde aprendi o que hoje está nos produtos</summary>
-
-| Projeto | Serve para | Onde estamos | Próximo passo |
-|---|---|---|---|
-| [DojoManager-Comercial](https://github.com/atnzpe/DojoManager-Comercial) | 1ª versão do Dojo Manager, em Google Apps Script | Encerrada | Histórico |
-| Dojo Manager em Firebase e versão para uma confederação 🔒 | 2ª e 3ª tentativas do Dojo Manager | Encerradas | Histórico |
-| [placar-eletronico](https://github.com/atnzpe/placar-eletronico) | Placar para Sambo e outras artes marciais, em Python (+ versão privada com os sons do árbitro) | Pronto; virou o placar ao vivo do Dojo Manager | Manter como código aberto |
-| [smart-manager-pro](https://github.com/atnzpe/smart-manager-pro) e [gestor-delivery](https://github.com/atnzpe/gestor-delivery) | Salões e delivery com painel de cozinha, em Apps Script | Encerrados; a lógica de pedidos foi para o SoFi OS | Referência |
-| Apps de oficina mecânica (2024 e 2025) | Clientes, veículos, peças e ordem de serviço, em Python + Flet | Encerrados | O código virou a base do Lagartixa de Fogo |
-| App para uma federação de artes marciais 🔒 | Materiais de treino e análise de movimento, em Python + Flet | Parado na versão 0.7 | As funções entram no Dojo Manager |
-| [krav_maga_analyzer](https://github.com/atnzpe/krav_maga_analyzer) | Compara o vídeo do aluno com o do mestre | Protótipo | Avaliar no Dojo Manager |
-
-</details>
-
-<details>
-<summary><b>Apps Android</b> · Python + Flet virando APK para celular e TV</summary>
-
-| Projeto | Serve para | Onde estamos | Próximo passo |
-|---|---|---|---|
-| [quiz_sfpc](https://github.com/atnzpe/quiz_sfpc) | Simulado para a certificação Scrum Foundation (SFPC) | Funciona no computador | APK pelo GitHub Actions e teste no celular e na TV |
-| [app-receitas](https://github.com/atnzpe/app-receitas) | Guia de receitas sem internet, com login, categorias e favoritos | Funciona no computador (MVVM) | APK e teste no celular |
-| [dose-certa](https://github.com/atnzpe/dose-certa) | Estoque de bebidas para bares e adegas: doses pelo peso da garrafa, venda e relatório do dia | Funciona no computador; regra da balança documentada com casos de teste | Tela da balança e APK; a mesma regra vira um módulo do SoFi OS |
-
-</details>
-
-<details>
-<summary><b>Estudos e cursos</b> · o caminho de aprendizado</summary>
-
-[regressao-linear](https://github.com/atnzpe/regressao-linear) · [page-teste](https://github.com/atnzpe/page-teste) (validação de estoques) · [ia-com-python](https://github.com/atnzpe/ia-com-python) · [processar-imagem-py](https://github.com/atnzpe/processar-imagem-py) · [ocb](https://github.com/atnzpe/ocb) · [ape](https://github.com/atnzpe/ape) · [bank_system_python](https://github.com/atnzpe/bank_system_python) · [lista_de_compras](https://github.com/atnzpe/lista_de_compras) · [geracpfpython](https://github.com/atnzpe/geracpfpython) · [ebook-da-cozinha-para-o-codigo](https://github.com/atnzpe/ebook-da-cozinha-para-o-codigo) · [friendly-memory](https://github.com/atnzpe/friendly-memory) · [PythonExercicios](https://github.com/atnzpe/PythonExercicios) · [studious-adventure](https://github.com/atnzpe/studious-adventure) · [ursos_e_cobras](https://github.com/atnzpe/ursos_e_cobras) · [supreme-adventure](https://github.com/atnzpe/supreme-adventure) · [blog-dev-frontend](https://github.com/atnzpe/blog-dev-frontend) · [blog-dev-backend](https://github.com/atnzpe/blog-dev-backend) · [Bootcamp BairesDev ML](https://github.com/atnzpe/Bootcamp-BairesDev---Machine-Learning-Training) · [supreme-octo-train](https://github.com/atnzpe/supreme-octo-train)
-
-Mais 13 repositórios privados com exercícios de cursos (técnico, lógica de programação, Java, Git) e protótipos pessoais com IA e automação.
-
-</details>
-
-🔒 = repositório privado (sem link).
-
----
-
-## 🛠️ Stack
-
-**Front-end**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000?style=flat-square&logo=bun&logoColor=white)
-
-**Back-end e dados**
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**Apps e automação**
-![Flet](https://img.shields.io/badge/Flet-0175C2?style=flat-square&logo=flutter&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
-
-**Estudando agora**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pest](https://img.shields.io/badge/Pest-F472B6?style=flat-square&logo=php&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-
-**Desenvolvimento com IA**
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-**Entrega**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**Como trabalho:** Scrum (backlog nas issues, um painel por projeto com os testes de cada pessoa, Definição de Pronto e página de andamento para cada cliente, com uma PO e QA testando antes do cliente); pair programming com IA (Claude Code e Gemini), em que eu crio a ideia, entendo a necessidade do usuário, defino os requisitos, reviso e testo o resultado; segurança no banco (Row Level Security, sistemas multi-instituição), acessibilidade (WCAG), SEO e testes automatizados (Vitest, Pest, pytest).
+## Jornada profissional
 
----
+<!-- Datas conforme o LinkedIn, que é a fonte da verdade. -->
+| Período | Cargo | Empresa |
+|---|---|---|
+| fev/2026 – atual | Desenvolvedor Full Stack Júnior | Projetos próprios e voluntários |
+| out/2026 – nov/2026 | Auxiliar de Estoque | Gaúcho Parafusos |
+| mai/2022 – mai/2026 | Assistente de Implantação de Software | POS Cash, alocado no Grupo Boticário |
+| jan/2021 – mai/2022 | Consultor de Onboarding e Suporte N2 | ABS Automação |
+| fev/2012 – mai/2022 | Suporte N1 (NCR Colibri) | ABS Automação |
+| 2007 – 2022 | Montagem e manutenção de computadores | Autônomo |
+| 2006 – 2012 | Logística e almoxarifado | Várias empresas |
+
+
+- **Implantação de ERP:** instalação, configuração e entrada em operação de sistemas de gestão e automação comercial.
+- **Suporte N1/N2:** atendimento, diagnóstico e solução de chamados de software e equipamentos.
+- **Treinamento de usuários:** capacitação das equipes que usam o sistema no dia a dia.
+
+## Estudos
+
+- **Formação:** Engenharia de Software (em andamento), Técnico em Desenvolvimento de Sistemas (2021 – 2022), Design Orientado a Dados na CESAR School (2025) e Eletricista Industrial no IFPE (em andamento).
+- **Agora:** Claude Code 101 e Git/GitHub na prática, dentro dos meus projetos.
+- **Inscrito, a partir de 2027:** Certificado de IA do Google; Python 1, Python 2 e Ciência de Dados com Python, da Cisco.
+- **Como desenvolvo:** com apoio de IA (Claude Code e Gemini). Eu crio a ideia, defino os requisitos, reviso e testo.
+
+## GitHub em números
+
+<!-- Os dois cartões vêm de um serviço gratuito; a cobrinha é gerada por .github/workflows/cobrinha.yml. -->
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=atnzpe&theme=github" alt="Estatísticas do GitHub: commits, pull requests e issues" width="48%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=atnzpe&theme=github" alt="Linguagens mais usadas nos repositórios" width="48%">
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atnzpe/atnzpe/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/atnzpe/atnzpe/output/github-contribution-grid-snake.svg">
+  <img alt="Gráfico de contribuições animado" src="https://raw.githubusercontent.com/atnzpe/atnzpe/output/github-contribution-grid-snake.svg">
 </picture>
