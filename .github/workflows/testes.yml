@@ -1,0 +1,20 @@
+# Arquivo: testes.yml
+# Para que serve: roda os testes do perfil sozinho em cada pull request. Se um falhar, o PR fica com um X vermelho.
+name: Testes
+
+# Quando roda: ao abrir ou atualizar um pull request.
+on:
+  pull_request:
+
+# Permissão mínima: só ler os arquivos.
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      # Baixa os arquivos do repositório.
+      - uses: actions/checkout@v4
+      # Roda os testes com o Node que já vem na máquina do GitHub.
+      - run: node --test testes/perfil.test.mjs
