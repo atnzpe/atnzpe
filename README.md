@@ -6,7 +6,7 @@
 
 **Mais de 14 anos implantando e dando suporte a sistemas ERP e automação comercial, agora também no desenvolvimento.**
 
-Curso Engenharia de Software (Descomplica, conclusão em 2028).<br>
+Curso Engenharia de Software (Descomplica, previsão de conclusão: 2028).<br>
 Busco vaga CLT ou estágio em **suporte, implantação ou desenvolvimento júnior**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gleysonatanazio/)
@@ -117,7 +117,7 @@ Busco vaga CLT ou estágio em **suporte, implantação ou desenvolvimento júnio
 
 ## Estudos
 
-- **Formação:** Engenharia de Software (em andamento), Técnico em Desenvolvimento de Sistemas (2021 – 2022), Design Orientado a Dados na CESAR School (2025) e Eletricista Industrial no IFPE (em andamento).
+- **Formação:** Engenharia de Software (em andamento, 23 de 49 disciplinas concluídas), Técnico em Desenvolvimento de Sistemas (2021 – 2022), Design Orientado a Dados na CESAR School (2025) e Eletricista Industrial no IFPE (em andamento).
 - **Agora:** Claude Code 101 e Git/GitHub na prática, dentro dos meus projetos.
 - **Inscrito, a partir de 2027:** Certificado de IA do Google; Python 1, Python 2 e Ciência de Dados com Python, da Cisco.
 - **Como desenvolvo:** com apoio de IA (Claude Code e Gemini). Eu crio a ideia, defino os requisitos, reviso e testo.
