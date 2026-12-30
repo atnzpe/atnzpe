@@ -80,7 +80,6 @@ Busco vaga CLT ou estágio em **suporte, implantação ou desenvolvimento júnio
 - **[Ragnar Ukraine Course](https://ragnarukrainecourse.com.br/):** plataforma de cursos no ar (versão 0.86), com Pix, videoaulas e painel do instrutor. Laravel, React e MySQL.
 - **Lagartixa de Fogo:** app de oficina que funciona sem internet, em construção. Cadastros e estoque prontos; ordem de serviço é a próxima fase. Python e Flet.
 - **SoFi OS:** agendamento, estoque e vendas para pequenos negócios, em teste com uma loja. React e Supabase.
-- **[IBTO](https://ib-to.org):** site no ar e plataforma de cursos em ambiente de teste, em pausa. React e Laravel.
 - **[COBRAM](https://cobram.org/) e [MAIC](https://internationalconfederation.org/):** qualidade (QA), SEO e acessibilidade dos sites, como voluntário.
 
 ## Stack
