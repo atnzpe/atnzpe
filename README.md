@@ -74,10 +74,15 @@ Busco vaga CLT ou estágio em **suporte, implantação ou desenvolvimento júnio
   </tr>
 </table>
 
+### 3DroneAssú
+
+<!-- A empresa está em preparação e ainda não tem cliente pagante; o texto diz isso. -->
+Estou preparando a **[3DroneAssú](https://github.com/3droneassu)**, para ajudar pequenas lojas a colocar o sistema para funcionar, sem parar as vendas. Começa por implantação e suporte à distância; o site está em construção. Contato: [Instagram](https://www.instagram.com/3droneassu/).
+
 ### Outros projetos
 
 <!-- Situação de 30/12/2026. Projeto privado aparece sem link de código. -->
-- **[Ragnar Ukraine Course](https://ragnarukrainecourse.com.br/):** plataforma de cursos no ar (versão 0.86), com Pix, videoaulas e painel do instrutor. Laravel, React e MySQL.
+- **[Ragnar Ukraine Course](https://ragnarukrainecourse.com.br/):** plataforma de cursos no ar (versão 0.86), com Pix, videoaulas e painel do instrutor. Projeto de apoio, sem cobrança. Laravel, React e MySQL.
 - **Lagartixa de Fogo:** app de oficina que funciona sem internet, em construção. Cadastros e estoque prontos; ordem de serviço é a próxima fase. Python e Flet.
 - **SoFi OS:** agendamento, estoque e vendas para pequenos negócios, em teste com uma loja. React e Supabase.
 - **[COBRAM](https://cobram.org/) e [MAIC](https://internationalconfederation.org/):** qualidade (QA), SEO e acessibilidade dos sites, como voluntário.
